@@ -1,1 +1,3 @@
-Welcome to the FCModrinth wiki!
+# Welcome to Farming Crossing!
+
+## Major Features
