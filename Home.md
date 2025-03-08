@@ -1,3 +1,1 @@
-# Welcome to Farming Crossing!
-
-## Major Features
+Welcome to the farming-crossing-6 wiki!
