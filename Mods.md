@@ -5,3 +5,7 @@
 - Jade
 - jei
 - MouseTweaks
+- sophisticatedbackpacks
+- sophisticatedcore
+- sophisticatedstorage
+- sophisticatedstorageinmotion
