@@ -9,3 +9,4 @@
 - sophisticatedcore
 - sophisticatedstorage
 - sophisticatedstorageinmotion
+- InventoryProfilesNext
