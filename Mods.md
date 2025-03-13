@@ -10,3 +10,4 @@
 - sophisticatedstorage
 - sophisticatedstorageinmotion
 - InventoryProfilesNext
+- incontrol (hostile mobs will spawn if removed)

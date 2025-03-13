@@ -1,4 +1,6 @@
 # Mod Configurations
+## In Control:
+- All natural hostile mobs (with the exception of pillagers and wardens) outside of spawners are disabled on easy and normal difficulty
 ## Alex mobs:
 - raccoonStealFromChests = false
 - seagullStealing = false
