@@ -1,5 +1,4 @@
-# Modpack Items
-## Miles Ticket / Miles Booklet
+# Miles Ticket / Miles Booklet
 - currency item for the modpack
 - Miles Booklet are worth 50 tickets
 - You can bundle Miles Tickets to Miles Booklets by shift right-clicking a Miles Ticket
