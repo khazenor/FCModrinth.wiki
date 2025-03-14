@@ -12,3 +12,4 @@
 - InventoryProfilesNext
 - incontrol (hostile mobs will spawn if removed)
 - farmers-cutting-regions-unexplored
+- fish on the line
