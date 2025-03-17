@@ -1,3 +1,8 @@
+# Farming Crossing: New Frontiers 0.0.2:
+- Market implemented!
+## Downloads:
+- https://www.dropbox.com/scl/fi/ixpcsd68648yoy79xjx6q/Farming-Crossing-New-Frontiers-0.0.2.mrpack?rlkey=u9rophe75180wk1g3t37fzsnu&dl=0
+- https://www.dropbox.com/scl/fi/pcw01wt93ueqc6ub6olpv/Farming-Crossing-New-Frontiers-0.0.2_serverPack.zip?rlkey=1n6uf1ovz0bmv6oe28g72c7y3&dl=0
 # Farming Crossing: New Frontiers 0.0.1:
 - Collection mechanic implemented!
 ## The Collectathon Mechanic
