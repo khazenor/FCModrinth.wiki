@@ -2,6 +2,7 @@
 
 ## Wiki links:
 - [Collectathon Mechanic](https://github.com/khazenor/FCModrinth/wiki/Collectathon)
+- [Farming for Blockheads Market](https://github.com/khazenor/FCModrinth/wiki/Farming-for-Blockheads-Market)
 - [Mod Configurations](https://github.com/khazenor/FCModrinth/wiki/Mod-Configurations)
 - [Miles Tickets](https://github.com/khazenor/FCModrinth/wiki/Miles-Tickets)
 - [Mods Info](https://github.com/khazenor/FCModrinth/wiki/Mods)
