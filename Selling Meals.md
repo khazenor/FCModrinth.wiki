@@ -15,4 +15,7 @@
     - Clicking on a non-checked menu will swap your current menu with that menu
   - (If there is no current order) The meals you have in your menu
   - (If there is a current order) The meals your customer still needs and meals your customer has already received
+
+# Getting and Filling the Order
 - Right clicking a villager with the menu will results in an order of random meals from your menu.
+- Right clicking a villager with a meal in their order will submit the meal for their order.
